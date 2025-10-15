@@ -1,0 +1,71 @@
+# ---------------------------
+# Core Python ignores
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.log
+
+# ---------------------------
+# Virtual environments
+# ---------------------------
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# ---------------------------
+# IDE / Editor settings
+# ---------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------
+# OS-specific files
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Streamlit & app data
+# ---------------------------
+.streamlit/secrets.toml
+.streamlit/cache/
+.streamlit/config.toml
+
+# ---------------------------
+# RAG project data
+# ---------------------------
+data/
+temp_uploads/
+docs/__pycache__/
+vector_db/
+*.pdf
+*.csv
+
+# ---------------------------
+# Test outputs
+# ---------------------------
+.pytest_cache/
+htmlcov/
+coverage.xml
+
+# ---------------------------
+# Jupyter / analysis files
+# ---------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# ---------------------------
+# Backup or temporary files
+# ---------------------------
+*.bak
+*.tmp
+*.old
+*.orig
+

@@ -1,0 +1,14 @@
+# .env
+
+
+# GROQ API 
+GROQ_API_KEY=xxxxxxxxxxxxxxxx
+
+# Vector Database Path
+VECTOR_DB_PATH=./data/vector_db
+
+# Logging Level
+LOG_LEVEL=INFO
+
+
+

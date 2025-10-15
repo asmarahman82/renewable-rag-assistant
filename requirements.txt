@@ -1,0 +1,22 @@
+# Core LangChain + Groq RAG Stack
+langchain==0.3.2
+langchain-groq==0.1.4
+langchain-text-splitters==0.3.0
+
+# Vector Store and Embeddings
+chromadb==0.5.5
+sentence-transformers==3.0.1
+
+# Environment and Utilities
+python-dotenv==1.0.1
+
+# Guardrails for safe LLM responses
+guardrails-ai==0.6.0
+
+# Streamlit frontend for your app
+streamlit==1.39.0
+
+# Optional helpers (recommended)
+pypdf==4.3.1          # For PDF parsing
+tqdm==4.66.5          # For progress bars
+numpy==1.26.4
