@@ -55,3 +55,7 @@ The user asks a question in Streamlit.
 The app retrieves the most relevant chunks from ChromaDB.
 These are passed to Groq LLM, which generates a concise, context-aware answer.
 If the content isn’t found → returns "NOT_IN_DOCUMENT".
+
+# License:
+
+This project is distributed under the MIT License, allowing commercial and academic use.
